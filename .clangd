@@ -1,0 +1,13 @@
+CompileFlags:
+  CompilationDatabase: build
+  Remove:
+    - "-std:*"
+    - "/std:*"
+  Add:
+    - "/std:c++latest"
+    - "-fms-compatibility-version=19.52"
+    - "/imsvcD:/VS/product/VC/Tools/MSVC/14.52.37025/include"
+    - "/imsvcD:/Windows Kits/10/Include/10.0.26100.0/ucrt"
+    - "/imsvcD:/Windows Kits/10/Include/10.0.26100.0/um"
+    - "/imsvcD:/Windows Kits/10/Include/10.0.26100.0/shared"
+    - "/imsvcD:/Windows Kits/10/Include/10.0.26100.0/winrt"
